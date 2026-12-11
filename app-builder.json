@@ -1,0 +1,36 @@
+{
+  "app_name": "Optic Bench",
+  "package_name": "optic-bench",
+  "version": "0.1.3",
+  "description": "A benchmark for the CardputerZero",
+  "store": {
+    "summary": "Benchmark CPU, RAM, storage, 2D and GPU, and compare on a shared board.",
+    "description": "Optic Bench measures how fast your CardputerZero is and gives it a score you can compare.\n\n- CPU: six tests on one thread and on all four (compression, SHA-256, sorting, Mandelbrot, n-body, pointer chasing).\n- RAM: fill, copy and random-read latency.\n- Storage: sequential read and write and random 4K reads on your card.\n- 2D: LVGL drawing off-screen and on the device's own panel.\n- GPU: an OpenGL ES 2 scene through the VC4 driver, when the driver is present.\n\nA score of 1000 means as fast as the reference CardputerZero. Each result keeps the temperature, load and throttling state it was measured in, so you can tell a fair run from a hot one. Past results are kept on the device.\n\nYou can share a result to the public board under a name you choose and see how other units did. Sharing is optional; a run takes about 100 seconds and nothing is sent unless you share. Sharing uses curl.",
+    "categories": [
+      "System Tools"
+    ],
+    "screenshots": [
+      "store/screenshots/1-home.png",
+      "store/screenshots/2-running.png",
+      "store/screenshots/3-result.png",
+      "store/screenshots/4-board.png"
+    ],
+    "icon": "store/icon-256.png",
+    "license": "MIT",
+    "source_repo": "",
+    "author": {
+      "github": "zedward856-spec",
+      "display_name": "sl01220"
+    },
+    "share_code": "BNCH",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    }
+  }
+}
